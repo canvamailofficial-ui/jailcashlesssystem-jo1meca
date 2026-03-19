@@ -1,0 +1,173 @@
+@import "tailwindcss" source("../");
+
+:root {
+  --bjmp-navy: #0d2b54;
+  --bjmp-navy-dark: #091e3a;
+  --bjmp-navy-light: #1a4080;
+  --bjmp-gold: #c9a227;
+  --bjmp-gold-light: #e8c040;
+  --bjmp-gold-dark: #a07d1a;
+  --bjmp-bg: #f0f4f8;
+  --bjmp-sidebar: #0a1f3d;
+}
+
+body {
+  @apply m-0;
+  font-family: "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell",
+    "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bjmp-bg);
+}
+
+.bjmp-sidebar {
+  background-color: var(--bjmp-sidebar);
+}
+
+.bjmp-header {
+  background: linear-gradient(135deg, var(--bjmp-navy-dark) 0%, var(--bjmp-navy) 100%);
+  border-bottom: 3px solid var(--bjmp-gold);
+}
+
+.bjmp-gold-text {
+  color: var(--bjmp-gold);
+}
+
+.bjmp-card {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.bjmp-btn-primary {
+  background-color: var(--bjmp-navy);
+  color: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.375rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.bjmp-btn-primary:hover {
+  background-color: var(--bjmp-navy-light);
+}
+
+.bjmp-btn-gold {
+  background-color: var(--bjmp-gold);
+  color: var(--bjmp-navy-dark);
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.375rem;
+  font-weight: 700;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.bjmp-btn-gold:hover {
+  background-color: var(--bjmp-gold-light);
+}
+
+.bjmp-input {
+  border: 1px solid #cbd5e0;
+  border-radius: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.bjmp-input:focus {
+  border-color: var(--bjmp-navy);
+  box-shadow: 0 0 0 2px rgba(13, 43, 84, 0.15);
+}
+
+.bjmp-badge-pdl {
+  background-color: #dbeafe;
+  color: #1e40af;
+  padding: 0.125rem 0.625rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.bjmp-badge-officer {
+  background-color: #d1fae5;
+  color: #065f46;
+  padding: 0.125rem 0.625rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.bjmp-badge-admin {
+  background-color: #fef3c7;
+  color: #92400e;
+  padding: 0.125rem 0.625rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  border-left: 4px solid var(--bjmp-gold);
+  box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  color: #94a3b8;
+  text-decoration: none;
+  transition: all 0.2s;
+  font-size: 0.875rem;
+}
+
+.nav-item:hover {
+  background-color: rgba(255,255,255,0.1);
+  color: white;
+}
+
+.nav-item.active {
+  background-color: var(--bjmp-gold);
+  color: var(--bjmp-navy-dark);
+  font-weight: 700;
+}
+
+.table-header {
+  background-color: var(--bjmp-navy);
+  color: white;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  padding: 1rem;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 32rem;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
